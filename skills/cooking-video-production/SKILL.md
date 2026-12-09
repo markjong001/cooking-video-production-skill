@@ -1,6 +1,6 @@
 ---
 name: cooking-video-production
-description: Plan, produce, revise, and verify short instructional cooking videos using shot continuity, separate audio layers, and evidence-backed private review. Apply only to cooking demonstrations; not music videos, travel, drama, or general animation.
+description: Plan, produce, revise, and verify short instructional cooking videos using shot continuity, separate audio layers, and evidence-backed private review. Apply only to instructional cooking demonstrations.
 ---
 
 # Cooking video production
