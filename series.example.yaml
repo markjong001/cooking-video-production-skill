@@ -1,0 +1,14 @@
+# Blank example. Fill only with rights-cleared, project-local references.
+series_name: ""
+# Optional local demonstration: ../assets/official-front.png (relative to config/).
+character_reference: ""
+setting_reference: ""
+recipe_source: ""
+voice_profile: ""
+background_music_source: ""
+private_delivery_destination: ""
+default_frame_rate: null
+default_aspect_ratio: ""
+recipe_card_policy: ""
+highlight_policy: "only_when_requested"
+notes: "Episode instructions override these defaults. This file grants no external action."
