@@ -1,0 +1,332 @@
+{
+  "case": "Actual God-tier egg fried rice production; public copies are newly remixed no-BGM examples, not the exact approved private audio masters",
+  "source_record": {
+    "approved_full_v005_sha256": "f4dd71446ad74b18aee962a9b3008dc1e6eec5dc1d61e01b1dfa69ed338bc16b",
+    "approved_full_v005_bytes": 15286629,
+    "approved_highlight_v009_sha256": "b32231eb41b3d7f57afd386b854761dacbd761256dcecc2fd5daeb8889b0f6ba",
+    "approved_highlight_v009_bytes": 6784658,
+    "original_static_animatic_v001_sha256": "efb9b384b0252dc36f3751e430130649445d553779814ddb6bdba71d4ef10246",
+    "original_static_animatic_v001_bytes": 1632660,
+    "original_voice_animatic_v002_sha256": "e6597651134c4805d680185cf638784cf5e3c904c667f8d004da725c7a255c5f",
+    "original_voice_animatic_v002_bytes": 2141911,
+    "voice_animatic_v002_included": false,
+    "voice_animatic_v002_exclusion_reason": "Temporary audio provenance was not cleared for a downloadable example",
+    "submitted_T_prompt_sha256": "9831e6c8ded4db0afd4bb92b52e3e57cee7ce52bb64514acc4566725640ba3a2",
+    "submitted_T_api_sha256": "dc96ee122db6255fee6db88dc4021ff593db8a7f3a5c6725e1fd4c925f1b71d7",
+    "T_first_image_original_sha256": "eea94699ae251ea9662d9f3125e59f1bba3f8c4e32e3cf61c8a5b93fd9bf159c",
+    "T_storyboard_image_original_sha256": "244b150541f3aef086d0ea9bfc952b961895468a96f50b9fbb7efa8a42c01536"
+  },
+  "audio_provenance": {
+    "full": "Existing v005 independent B/soft VO and edited H3 cooking stem, H3 gain 0.72 and VO sidechain duck; 10C music input omitted",
+    "highlight": "Existing v009 independent B/soft VO and accepted cooking stem, including a 0.97s CC0 frying sound over the landing; 10C music input omitted",
+    "highlight_cc0_frying_sound": "https://bigsoundbank.com/frying-pan-2-s0144.html",
+    "source_audio_audition": "No new credible human listening in this build; decode, provenance and signal tests are technical only",
+    "generated_H3_sound_warning": "The H3 stem may contain incidental model-generated artifacts; no broad absence-of-music claim is made"
+  },
+  "full_mapping_24fps": [
+    {
+      "shot": "A",
+      "output_frames": [
+        0,
+        123
+      ],
+      "output_seconds": [
+        0.0,
+        5.167
+      ],
+      "source_in_frame": 0,
+      "source_frames_used": 124
+    },
+    {
+      "shot": "B",
+      "output_frames": [
+        124,
+        203
+      ],
+      "output_seconds": [
+        5.167,
+        8.5
+      ],
+      "source_in_frame": 0,
+      "source_frames_used": 80
+    },
+    {
+      "shot": "C",
+      "output_frames": [
+        204,
+        253
+      ],
+      "output_seconds": [
+        8.5,
+        10.583
+      ],
+      "source_in_frame": 0,
+      "source_frames_used": 50
+    },
+    {
+      "shot": "D",
+      "output_frames": [
+        254,
+        377
+      ],
+      "output_seconds": [
+        10.583,
+        15.75
+      ],
+      "source_in_frame": 0,
+      "source_frames_used": 124
+    },
+    {
+      "shot": "E",
+      "output_frames": [
+        378,
+        461
+      ],
+      "output_seconds": [
+        15.75,
+        19.25
+      ],
+      "source_in_frame": 40,
+      "source_frames_used": 84
+    },
+    {
+      "shot": "F",
+      "output_frames": [
+        462,
+        509
+      ],
+      "output_seconds": [
+        19.25,
+        21.25
+      ],
+      "source_in_frame": 16,
+      "source_frames_used": 48
+    },
+    {
+      "shot": "G",
+      "output_frames": [
+        510,
+        557
+      ],
+      "output_seconds": [
+        21.25,
+        23.25
+      ],
+      "source_in_frame": 24,
+      "source_frames_used": 48
+    },
+    {
+      "shot": "H",
+      "output_frames": [
+        558,
+        602
+      ],
+      "output_seconds": [
+        23.25,
+        25.125
+      ],
+      "source_in_frame": 0,
+      "source_frames_used": 45
+    },
+    {
+      "shot": "T",
+      "output_frames": [
+        603,
+        698
+      ],
+      "output_seconds": [
+        25.125,
+        29.125
+      ],
+      "source_in_frame": 24,
+      "source_frames_used": 96
+    },
+    {
+      "shot": "U",
+      "output_frames": [
+        699,
+        746
+      ],
+      "output_seconds": [
+        29.125,
+        31.125
+      ],
+      "source_in_frame": 0,
+      "source_frames_used": 48
+    },
+    {
+      "shot": "V",
+      "output_frames": [
+        747,
+        794
+      ],
+      "output_seconds": [
+        31.125,
+        33.125
+      ],
+      "source_in_frame": 0,
+      "source_frames_used": 48
+    },
+    {
+      "shot": "J",
+      "output_frames": [
+        795,
+        904
+      ],
+      "output_seconds": [
+        33.125,
+        37.708
+      ],
+      "source_in_frame": 0,
+      "source_frames_used": 110
+    },
+    {
+      "shot": "K",
+      "output_frames": [
+        905,
+        964
+      ],
+      "output_seconds": [
+        37.708,
+        40.208
+      ],
+      "source_in_frame": 0,
+      "source_frames_used": 60
+    }
+  ],
+  "highlight_mapping_24fps": [
+    {
+      "shot": "X-A",
+      "output_frames": [
+        0,
+        47
+      ],
+      "output_seconds": [
+        0.0,
+        2.0
+      ],
+      "source_in_frame": 0,
+      "source_frames_used": 48
+    },
+    {
+      "shot": "X-D",
+      "output_frames": [
+        48,
+        119
+      ],
+      "output_seconds": [
+        2.0,
+        5.0
+      ],
+      "source_in_frame": 24,
+      "source_frames_used": 72
+    },
+    {
+      "shot": "X-E",
+      "output_frames": [
+        120,
+        167
+      ],
+      "output_seconds": [
+        5.0,
+        7.0
+      ],
+      "source_in_frame": 48,
+      "source_frames_used": 48
+    },
+    {
+      "shot": "X-T",
+      "output_frames": [
+        168,
+        239
+      ],
+      "output_seconds": [
+        7.0,
+        10.0
+      ],
+      "source_in_frame": 24,
+      "source_frames_used": 72
+    },
+    {
+      "shot": "X-U",
+      "output_frames": [
+        240,
+        275
+      ],
+      "output_seconds": [
+        10.0,
+        11.5
+      ],
+      "source_in_frame": 0,
+      "source_frames_used": 36
+    },
+    {
+      "shot": "X-V",
+      "output_frames": [
+        276,
+        311
+      ],
+      "output_seconds": [
+        11.5,
+        13.0
+      ],
+      "source_in_frame": 0,
+      "source_frames_used": 36
+    },
+    {
+      "shot": "X-J",
+      "output_frames": [
+        312,
+        359
+      ],
+      "output_seconds": [
+        13.0,
+        15.0
+      ],
+      "source_in_frame": 60,
+      "source_frames_used": 48
+    }
+  ],
+  "files": {
+    "full-40s-no-bgm.mp4": {
+      "bytes": 15214882,
+      "sha256": "58fae064553a818c468376865165d1c4a9280e940e06f4128eefdbbfa05941f1"
+    },
+    "highlight-15s-no-bgm.mp4": {
+      "bytes": 6761579,
+      "sha256": "e06b335dc9835ed6da4a84d45ad28b2f2df600bd45dd3e781fa1cdbe34a04210"
+    },
+    "static-animatic-38s-silent.mp4": {
+      "bytes": 1632660,
+      "sha256": "35f40dd0f8ec59f32882bf9c40481fd07bdb20261178148495a3e4241cfb90ea"
+    },
+    "T-storyboard-source.png": {
+      "bytes": 2070916,
+      "sha256": "14850f110324433ffccde96b9a63fff2de4762f738ba67a5116c2a91d6fa559a"
+    },
+    "T-first-frame.png": {
+      "bytes": 1333462,
+      "sha256": "c44c07e38a9501503af58a4ea2134025bf2b3853faaa90139b2c1b1e7d109bd1"
+    },
+    "T-submitted-prompt.txt": {
+      "bytes": 1235,
+      "sha256": "fdab6f3faffcb7a1f93ec0c925a9bb8f3fa47cee7e840bbe2094da092ebf6629"
+    },
+    "T-submitted-api-excerpt.json": {
+      "bytes": 602,
+      "sha256": "edcef078cef93f341d8ea8449abc3d4818a706bc0b2d9544dc826d4886c32155"
+    },
+    "README.md": {
+      "bytes": 4685,
+      "sha256": "09d7f02ad43128f393094060fbfd78f37aa65a2e90f2f55fe9bb95e76e219a65"
+    },
+    "storyboard-and-timeline.md": {
+      "bytes": 3060,
+      "sha256": "6e07f014f62ef5f278a436c0cb3f2607a8c09bd6ba080a99cb82913da7df154c"
+    },
+    "technical-validation.json": {
+      "bytes": 4628,
+      "sha256": "542e55f9c56942c738ba18f7947a9ced66b293822f9851c78aec2e8fa234b416"
+    }
+  }
+}

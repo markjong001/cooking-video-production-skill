@@ -1,0 +1,184 @@
+{
+  "scope": "technical verification only; no new human listening",
+  "media": {
+    "full-40s-no-bgm.mp4": {
+      "bytes": 15214882,
+      "sha256": "58fae064553a818c468376865165d1c4a9280e940e06f4128eefdbbfa05941f1",
+      "container_duration_seconds": 40.228353,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 720,
+          "height": 1280,
+          "nb_frames": "965"
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "nb_frames": "1886"
+        }
+      ],
+      "video_stream_sha256_matches_approved_source": true,
+      "full_decode_errors": 0,
+      "audio": {
+        "windows": [
+          {
+            "seconds": [
+              0,
+              5
+            ],
+            "rms_dbfs": -26.27,
+            "peak": 0.41548
+          },
+          {
+            "seconds": [
+              5,
+              10
+            ],
+            "rms_dbfs": -25.18,
+            "peak": 0.37174
+          },
+          {
+            "seconds": [
+              10,
+              15
+            ],
+            "rms_dbfs": -25.17,
+            "peak": 0.35795
+          },
+          {
+            "seconds": [
+              15,
+              20
+            ],
+            "rms_dbfs": -27.54,
+            "peak": 0.42577
+          },
+          {
+            "seconds": [
+              20,
+              25
+            ],
+            "rms_dbfs": -23.74,
+            "peak": 0.35689
+          },
+          {
+            "seconds": [
+              25,
+              30
+            ],
+            "rms_dbfs": -31.56,
+            "peak": 0.38662
+          },
+          {
+            "seconds": [
+              30,
+              35
+            ],
+            "rms_dbfs": -42.05,
+            "peak": 0.28255
+          },
+          {
+            "seconds": [
+              35,
+              40
+            ],
+            "rms_dbfs": -25.65,
+            "peak": 0.37506
+          },
+          {
+            "seconds": [
+              40,
+              40.21333333333333
+            ],
+            "rms_dbfs": -240.0,
+            "peak": 0.0
+          }
+        ],
+        "digital_clip_samples": 0,
+        "credible_listening": "not performed"
+      }
+    },
+    "highlight-15s-no-bgm.mp4": {
+      "bytes": 6761579,
+      "sha256": "e06b335dc9835ed6da4a84d45ad28b2f2df600bd45dd3e781fa1cdbe34a04210",
+      "container_duration_seconds": 15.02002,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 720,
+          "height": 1280,
+          "nb_frames": "360"
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "aac",
+          "nb_frames": "705"
+        }
+      ],
+      "video_stream_sha256_matches_approved_source": true,
+      "full_decode_errors": 0,
+      "audio": {
+        "windows": [
+          {
+            "seconds": [
+              0,
+              5
+            ],
+            "rms_dbfs": -26.11,
+            "peak": 0.41494
+          },
+          {
+            "seconds": [
+              5,
+              10
+            ],
+            "rms_dbfs": -26.69,
+            "peak": 0.42786
+          },
+          {
+            "seconds": [
+              10,
+              15
+            ],
+            "rms_dbfs": -26.16,
+            "peak": 0.42861
+          },
+          {
+            "seconds": [
+              15,
+              15.018666666666666
+            ],
+            "rms_dbfs": -136.73,
+            "peak": 0.0
+          }
+        ],
+        "digital_clip_samples": 0,
+        "credible_listening": "not performed"
+      }
+    },
+    "static-animatic-38s-silent.mp4": {
+      "bytes": 1632660,
+      "sha256": "35f40dd0f8ec59f32882bf9c40481fd07bdb20261178148495a3e4241cfb90ea",
+      "container_duration_seconds": 38.0,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 720,
+          "height": 1280,
+          "nb_frames": "912"
+        }
+      ],
+      "video_stream_sha256_matches_approved_source": true,
+      "full_decode_errors": 0
+    }
+  },
+  "privacy_scan": {
+    "public_case_text_files": "passed patterns for local paths, private links, execution identifiers, secrets",
+    "container_metadata": "only generic codec/container tags inspected; no custom source tags copied",
+    "image_metadata": "public PNGs re-encoded pixel-equivalent without source metadata"
+  }
+}

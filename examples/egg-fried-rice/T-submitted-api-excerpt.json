@@ -1,0 +1,16 @@
+{
+  "role": "Sanitized excerpt of the actual submitted ComfyUI API graph for T, not a new proposal",
+  "mode": "MiniMaxH3ImageToVideo",
+  "first_frame": "T-first-frame.png",
+  "prompt_file": "T-submitted-prompt.txt",
+  "prompt_sha256": "9831e6c8ded4db0afd4bb92b52e3e57cee7ce52bb64514acc4566725640ba3a2",
+  "width": 736,
+  "height": 1312,
+  "frames": 124,
+  "unet": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+  "sampler": "res_multistep",
+  "scheduler": "simple",
+  "steps": 20,
+  "seed": 2026120941,
+  "picture_input": "one supplied first frame; no fabricated animatic tail"
+}
