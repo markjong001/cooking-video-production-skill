@@ -12,3 +12,11 @@ default_aspect_ratio: ""
 recipe_card_policy: ""
 highlight_policy: "only_when_requested"
 notes: "Episode instructions override these defaults. This file grants no external action."
+
+# Replace these with the traits of your own rights-cleared character.
+character_consistency:
+  immutable: []
+  variable: []
+  asymmetric: []
+  review_samples: [first_frame, middle_action, last_frame]
+  occluded_traits_policy: "Mark not visible; do not assume missing."
