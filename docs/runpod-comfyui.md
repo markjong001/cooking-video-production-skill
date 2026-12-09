@@ -9,7 +9,7 @@
 - [MiniMax H3 官方專案](https://github.com/MiniMax-AI/MiniMax-H3)及[官方整合指引](https://github.com/MiniMax-AI/awesome-minimax-h3-integration/blob/main/docs/run-h3-locally.md)。
 - [Comfy-Org H3 封裝與下載](https://huggingface.co/Comfy-Org/MiniMax-H3)。模型與量化版本授權另核，本倉庫不附權重。
 
-料理案例的既有 API 提交可確認 MiniMaxH3ImageToVideo、FL2VA INT8、單首圖、736×1312、124 幀、24fps、20 步。這是歷史配置，不是最低需求或品質保證。較早 MV 曾用 ComfyUI 0.30.0 準備 Ref2VA 多參考；不能推定目前料理環境同版。料理收據未保存可獨立核對的 ComfyUI commit／Python／PyTorch 鎖版，因此本頁不宣稱一鍵重現。實作前須讀實機 system_stats、節點 schema 和啟動日誌再記錄。
+料理案例的既有 API 提交可確認 MiniMaxH3ImageToVideo、FL2VA INT8、單首圖、736×1312、124 幀、24fps、20 步。這是歷史配置，不是最低需求或品質保證。料理收據未保存可獨立核對的 ComfyUI commit／Python／PyTorch 鎖版，因此本頁不宣稱一鍵重現。實作前須讀實機 system_stats、節點 schema 和啟動日誌再記錄。
 
 **未附可直接匯入的 GUI workflow JSON**。目前只提供已讀 API 送件結構的接線說明；class_type／inputs 字典不是含節點座標和 links 的 GUI JSON。不盲裝來源未核實的同名自訂節點。
 
@@ -43,7 +43,7 @@
 5. 同一採樣結果分別 → VAEDecode、VAEDecodeAudio，使用各自 VAE；images 和 audio → CreateVideo（24fps）→ SaveVideo（MP4）。不可漏接 audio。
 6. 案例幀數對齊 17*n+5，124 幀為有效歷史例；不能任意以秒乘 fps 直接送。
 
-FL2VA 可用首／尾條件，本案例只接單首圖，不是永久一圖規則。MV 的 Ref2VA／多參考需另核 Picture／Guide 與錨點，不套到每鏡料理；本頁未驗新的三錨點 JSON。
+FL2VA 可用首／尾條件，本案例只接單首圖，不是永久一圖規則。
 
 ## 聲音、短測與停機
 
@@ -54,19 +54,18 @@ FL2VA 可用首／尾條件，本案例只接單首圖，不是永久一圖規�
 全數下載備份校驗後停止精確 Pod，回讀官方終態及活動資源。停止不等於終止／刪除；網路卷等持久儲存仍可能計費，另核帳單與保留政策，不擅刪共用卷。費率依當時官方帳戶畫面，本文件不給固定報價。
 
 
-## 兩種工作流的提示格式
+## 料理單首圖提示格式
 
-### 官方格式：I2VA／FL2VA 與 R2V
+### 官方格式：按實際圖片輸入選擇起句
 
 依 [ComfyUI 提示指南](https://docs.comfy.org/tutorials/video/minimax/minimax-h3-prompt-guide)及 [MiniMax base guide 的 alignment 段](https://github.com/MiniMax-AI/MiniMax-H3/blob/main/skills/h3-prompt-writing/references/base-en.txt#L15-L41) 逐模式選擇起句，空一行後才接核心欄位。I2VA 把第一張圖錨在開頭；FL2VA 需用它自己的首尾對齊起句，寫清第一圖 0 秒、第二圖實際末時刻及最終鏡號。請從官方段落取 FL2VA 原句並替換實際終點，不以 I2VA 起句假冒兩圖。
 
 模型檔名含 fl2va 不表示本次一定餵兩張圖；要看實際 first_frame／last_frame 的連線。案例是單首圖 I2VA 接線，歷史提交文字未含這份新版官方 alignment 起句，不能冒稱所有舊片已符合新格式；後續送件應重新按現行指南核對。
 
-Ref2VA／R2V 可另用多參考供角色、構圖或動作參照，實際標記如 <Picture 1>、<Picture 2> 必須對照載入次序；一張多格人設仍是自己的 Picture，不把格數當輸入圖數。Picture 與 Guide／錨點職責依所用 UI schema 核實，不宣稱能逐幀鎖切點。本頁只概述，不把 MV 納入料理 Skill。唱歌 MV 另案可有歌曲，不能套料理無人聲規則；無歌多參考影片則仍須依其格式寫無配樂的現場聲目標。
 
 ### 可複製的單首圖炒飯聲景示例
 
-下例是文件示範，未用這份新文字付費試跑；首圖應已有同鍋、同角色和熟蛋飯。沒有對白或歌詞，不寫節拍／歌曲／MV 來描述料理動作。
+下例是文件示範，未用這份新文字付費試跑；首圖應已有同鍋、同角色和熟蛋飯。沒有對白或歌詞，不寫節拍或歌曲 來描述料理動作。
 
 ```text
 For the target video, at 0.00 seconds into the target video, <Picture 1> (from [Shot 1]) is fully referenced.
